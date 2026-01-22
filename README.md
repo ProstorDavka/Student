@@ -1,2 +1,2 @@
 # Student
-Hello world
+Student
